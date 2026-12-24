@@ -19,10 +19,12 @@ def main():
             rs = [r for r in raw if r["method"] == method and abs(r["alpha"] - alpha) < 1e-9]
             acc_m, acc_s = mean_std([r["final"] for r in rs])
             f1_m, f1_s = mean_std([r["macro_f1"] for r in rs])
+            r90 = [next((h["round"] for h in r["history"] if h["acc"] >= 0.90), 101) for r in rs]
             rows.append({
                 "alpha": alpha, "method": method, "n_seeds": len(rs),
                 "acc_mean_pct": round(acc_m * 100, 3), "acc_std_pct": round(acc_s * 100, 3),
                 "macro_f1_mean_pct": round(f1_m * 100, 3), "macro_f1_std_pct": round(f1_s * 100, 3),
+                "r90_mean_round": round(st.mean(r90), 1),
             })
     (ROOT / "results/summary_main.json").write_text(json.dumps(rows, indent=2), encoding="utf-8")
     with (ROOT / "results/summary_main.csv").open("w", newline="", encoding="utf-8") as f:
