@@ -77,7 +77,7 @@ fig.savefig(ROOT / "figures/fig1_fedua_overview.png", dpi=260, bbox_inches="tigh
 plt.close(fig)
 
 # ---------------- Figure 2: learning curves ----------------
-fig, axes = plt.subplots(1, 3, figsize=(12.4, 3.9), sharey=True)
+fig, axes = plt.subplots(1, 3, figsize=(12.2, 5.0), sharey=True)
 methods = [
     ("fedavg", "FedAvg", NAVY, "-", 1.8),
     ("fedprox", "FedProx (μ=0.01)", BLUE, "--", 1.6),
