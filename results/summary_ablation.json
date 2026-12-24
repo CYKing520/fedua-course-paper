@@ -1,0 +1,86 @@
+[
+  {
+    "alpha": 0.05,
+    "gamma": 0.0,
+    "n_seeds": 5,
+    "acc_mean_pct": 90.673,
+    "acc_std_pct": 1.55
+  },
+  {
+    "alpha": 0.05,
+    "gamma": 1.0,
+    "n_seeds": 5,
+    "acc_mean_pct": 91.497,
+    "acc_std_pct": 1.357
+  },
+  {
+    "alpha": 0.05,
+    "gamma": 1.5,
+    "n_seeds": 5,
+    "acc_mean_pct": 91.608,
+    "acc_std_pct": 1.396
+  },
+  {
+    "alpha": 0.05,
+    "gamma": 2.0,
+    "n_seeds": 5,
+    "acc_mean_pct": 91.642,
+    "acc_std_pct": 1.471
+  },
+  {
+    "alpha": 0.1,
+    "gamma": 0.0,
+    "n_seeds": 5,
+    "acc_mean_pct": 92.988,
+    "acc_std_pct": 0.712
+  },
+  {
+    "alpha": 0.1,
+    "gamma": 1.0,
+    "n_seeds": 5,
+    "acc_mean_pct": 93.289,
+    "acc_std_pct": 0.391
+  },
+  {
+    "alpha": 0.1,
+    "gamma": 1.5,
+    "n_seeds": 5,
+    "acc_mean_pct": 93.411,
+    "acc_std_pct": 0.347
+  },
+  {
+    "alpha": 0.1,
+    "gamma": 2.0,
+    "n_seeds": 5,
+    "acc_mean_pct": 93.489,
+    "acc_std_pct": 0.317
+  },
+  {
+    "alpha": 0.5,
+    "gamma": 0.0,
+    "n_seeds": 5,
+    "acc_mean_pct": 94.502,
+    "acc_std_pct": 0.376
+  },
+  {
+    "alpha": 0.5,
+    "gamma": 1.0,
+    "n_seeds": 5,
+    "acc_mean_pct": 94.546,
+    "acc_std_pct": 0.336
+  },
+  {
+    "alpha": 0.5,
+    "gamma": 1.5,
+    "n_seeds": 5,
+    "acc_mean_pct": 94.58,
+    "acc_std_pct": 0.34
+  },
+  {
+    "alpha": 0.5,
+    "gamma": 2.0,
+    "n_seeds": 5,
+    "acc_mean_pct": 94.58,
+    "acc_std_pct": 0.316
+  }
+]

@@ -1,0 +1,9 @@
+alpha,gamma,validation_acc_mean_pct,n_seeds,note
+0.05,0.5,94.06,3,20% stratified holdout from official training split
+0.05,1.0,94.36,3,20% stratified holdout from official training split
+0.05,1.5,94.36,3,20% stratified holdout from official training split
+0.05,2.0,94.19,3,20% stratified holdout from official training split
+0.10,0.5,95.59,3,20% stratified holdout from official training split
+0.10,1.0,95.54,3,20% stratified holdout from official training split
+0.10,1.5,95.72,3,20% stratified holdout from official training split
+0.10,2.0,95.72,3,20% stratified holdout from official training split
